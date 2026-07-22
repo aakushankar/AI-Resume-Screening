@@ -1,0 +1,9 @@
+John Doe
+john.doe@example.com
++1 555-123-4567
+Education
+Bachelor of Science in Computer Science
+Experience
+Software Engineer at Example Corp. (2022 - Present)
+Skills
+Python, SQL, AWS
